@@ -1,0 +1,416 @@
+f8096fde603ce4393ed7a5cb6c4b776d5a8f63de11ca680ea750e6a3538572df1a3e85cd80b7648424ef1982cc0399030de9a397c9774b8405d43a0f9a82ce01
+havendos-apps 1
+serial 1798040857
+app asciiart
+name ASCII Art
+version 1.0.1
+author Tech Haven Studios
+category Apps
+summary Your text in big letters, ready to paste
+desc Five styles. Copy puts it on the clipboard for the Text Editor or Discord.
+min 0.9.20
+main main.py
+size 49714
+sha512 883903c928fb99819f6b71baa4b7b3b1a9c5e3703eda1426c010d98096b3fe81211bf00ba9564933852d7d2085698cf4c84fccf323befd687300d46b024fa698
+pkg asciiart-1.0.1.hap
+icon asciiart.png
+iconsize 19988
+iconsha dd2beaaf292d1901a28dbb8e2043ab5d6202c3389475206e6804b7258b3ad06077f444789646c03e1eb9e93088ed782731d7dab6a4c6f157b1038124761e5a4c
+end
+app castle3d
+name Castle 3D
+version 1.0.0
+author id Software and Tech Haven
+category Games
+summary Wolfenstein 3D's engine, with a castle of our own
+desc Five floors of a castle where the robots stopped listening, made for HavenDOS and played on the real engine of Wolfenstein 3D. Find the key, find the lift, and look for walls that move.
+desc Have the original Wolfenstein 3D or Spear of Destiny? Put its files in a .zip, change the end of its name to .w3d and open it in File Manager. Then this app plays that too.
+desc Arrows or WASD walk, the mouse turns, Ctrl or the mouse button shoots, Space opens doors, Shift runs, 1 to 4 choose a weapon, Esc is the menu, F1 the help, F11 the full screen.
+desc The engine is free software (GPL 2, Wolf4SDL): its source is in apps/castle3d/src of the HavenDOS repository. The robots, walls, floors and music are ours, under the same licence.
+kind native
+opens w3d wl1 wl6 sod
+min 0.9.20.2
+main app32.hx
+size 1943005
+sha512 fe4c7e14d04ec2fe88e8b2d1c1cb456f0acdfa9292fe4e82e66c151d3c119a01294c32f1a56ac67600fe6fda5b418e20dc76e7b660f67779f531b2efa682ccff
+pkg castle3d-1.0.0.hap
+icon castle3d.png
+iconsize 17237
+iconsha 444cf6915391689d57b340e28b62b4021c28a3821331e37d7dc5378fe168a7dc4a8f25c1fce60c8b713c537e88b03606d8190f74e16ad1a233ff95e2c2dcd6e1
+end
+app chess
+name Chess
+version 1.0.1
+author Tech Haven
+category Games
+summary Against the computer, or two at one board
+desc Chess with all its rules: castling, en passant, promotion, and a draw by repetition or after fifty moves.
+desc Four levels, from one that slips now and then to one that thinks four seconds about a move. Or play with two at one keyboard.
+desc Drag a piece, or click it and then where it goes. Undo as far as you like; a game you close is there when you come back.
+kind native
+min 0.9.20
+main app32.hx
+size 240847
+sha512 588a92ef8ab85d1bfc6e6198d60c023fa1f3822ba200f848ef6a79b9aa9abb51425800a53b9b19573932599c6146f08f0d5948b76670348a3504c6e46db8b947
+pkg chess-1.0.1.hap
+icon chess.png
+iconsize 18587
+iconsha 4dc88945079828de71d3705a537c46db2545689fb67a886badd9d3b16bdef7389c306dcb965134b7ed51c6852238342a4f77201dc50ef71a870b06edd5837f11
+end
+app comets
+name Comets
+version 1.0.1
+author Tech Haven Studios
+category Games
+summary Fly, shoot and stay in one piece
+desc Arrows or A and D turn, Up or W thrusts, Space shoots, P pauses.
+desc Big comets break into smaller ones. Some leave a shield or a triple shot.
+min 0.9.19.1
+main main.py
+size 45870
+sha512 7caf612ab6b81edd6c7f982596f60c6f364553f846396e151f9596756fdc170c006ab8f7aef2abb04abec03665ab6a4810dd3ae3f3ce0735bb40a6aa10e0cf17
+pkg comets-1.0.1.hap
+icon comets.png
+iconsize 19355
+iconsha bfdb66c907fda877da7e217996594bbdca1ce8b3dd6455a4ff7d0ff16ba7fa9a216b44d295aa669c4cee238e03eb5e29963dfefe88b4fa6ec15b5ec5f210465d
+end
+app dice
+name Dice
+version 1.0.1
+author Tech Haven Studios
+category Games
+summary Roll one to five dice
+desc Click Roll, or press Space. Pick how many dice with the arrow keys.
+min 0.9.19.1
+main main.py
+size 43400
+sha512 2c5af5e819936b95b1e4499d460c1ce78ffb5aa9af99b347b8613dacf933915e202e953c67cc2c038be6c4660c38c8e4d41521ae805c087f60e3173b6c430549
+pkg dice-1.0.1.hap
+icon dice.png
+iconsize 19710
+iconsha 36e2f80cff4df8cdaff3769fb687b7c7d20b6bc6423a7a607e6a7ecfe30240a810a9c2c8de56ef184e684228568dc510ee60ff822e988de455e0d472264af4d8
+end
+app doom
+name DOOM
+version 1.0.1
+author id Software and Tech Haven
+category Games
+summary The 1993 classic: the whole first episode
+desc Knee-Deep in the Dead, the nine levels of the shareware version 1.9, with sound effects and music.
+desc Arrows or WASD walk and turn, Ctrl or the mouse button shoots, Space opens doors, Shift runs, Esc is the menu.
+desc F11 is full screen.
+desc The program is free software (GPL 2): its source is in apps/doom/src of the HavenDOS repository. The game's data is id Software's shareware DOOM1.WAD, unchanged.
+kind native
+min 0.9.20
+main app32.hx
+size 5127684
+sha512 8e7711568e4d8c4f2d1dbe26aeef072d38af9bad083c6986e558c466bfe24c8e2a83e5336e5dcda7077e249ddce3c7751f9082ff86dc94e3db7c45d7c1a2fbfc
+pkg doom-1.0.1.hap
+icon doom.png
+iconsize 21505
+iconsha b76039b001636d134043a5c4ac35ea1101139d7446d680ea5d6e9e4adb8bfc3433ca224f8f86beb5b35fadf050868795a27165f247329338ce8785c75ba03ffe
+end
+app fortune
+name Fortune
+version 1.0.1
+author Tech Haven Studios
+category Media
+summary A line of programmer's wisdom
+desc Space shows another one, Left goes back.
+min 0.9.20
+main main.py
+size 38932
+sha512 cdd78f8e570dd60f08a5c6557f0e2abaf95a4844cff1533de7ab63d2e8b0989a968716bde1828cb3f3ec6bc7be85e82cef04f1d9bef9ad1cedf282346d4369a8
+pkg fortune-1.0.1.hap
+icon fortune.png
+iconsize 15989
+iconsha ca5f5b783c921e60e4d18b90ac9eaf53fe87e436160acbb6680c358951f6bea5d7f327930aecceec1e38b1c3f731c751930f1630ef338be8a335f543bb9c3921
+end
+app four
+name Four in a Row
+version 1.0.1
+author Tech Haven Studios
+category Games
+summary Against HavenDOS, on three levels, or with a friend
+desc Drop your discs and get four in a row before the other one does.
+desc Click a column, use the arrows, or press 1 to 7.
+min 0.9.19.1
+main main.py
+size 50586
+sha512 e68da3525d3b8a3be1e272ccc9bd8ec04301113ae584e6bf3667672380f443977aba271cb12783c02a52fb0d8964d08ac231f66116da9f5364b7d0651c9b0835
+pkg four-1.0.1.hap
+icon four.png
+iconsize 22182
+iconsha 2fcb933fe291dbd09db87c789d39e1d3e1c97edeeee080ec622e75016e12e6c03384b4a51cad1d6114cd0459632e164c35fbefffffcc1e9777a8002f7856f9e9
+end
+app gbplayer
+name GB Player
+version 1.0.0
+author Tech Haven
+category Games
+summary Plays Game Boy games, with four free ones inside
+desc A Game Boy in a window, with sound. Four free games come with it: Tobu Tobu Girl, Libbet and the Magic Floor, Squishy the Turtle and Sushi Nights.
+desc Have your own .gb files? Open one in File Manager and it goes on the shelf. Games that need a Game Boy Color don't work yet.
+desc Arrows move, X is A, Z is B, Enter is Start, Backspace is Select. F5 saves the moment you are in, F8 goes back to it. Esc is the menu, F11 the full screen.
+desc Made with Peanut-GB and minigb_apu (MIT). Who made the games, and their licences: credits.txt in the app's folder.
+kind native
+opens gb
+min 0.9.20.2
+main app32.hx
+size 720291
+sha512 f3d8bffe5741c613adcb53362cde85e581557705a6d5df48753f17061140b31d3620ee29cac0e50d434ada54af8908e8b8a995215b0a1e7d834be533530c3541
+pkg gbplayer-1.0.0.hap
+icon gbplayer.png
+iconsize 17485
+iconsha bb16ac8ec2590d7fa96401fca5acfece72e14d9bb4711b5c0b74f3a874771c25ef3dd69d1a325cae578f1488f8c1e550c654b5b3696f54bc95c2939915a021fd
+end
+app hacker
+name Hacker Mode
+version 1.0.1
+author Tech Haven Studios
+category Media
+summary Mash the keyboard and look like a film
+desc Whatever you type, code comes out. Tab types by itself. Nothing it shows is real.
+min 0.9.20
+main main.py
+size 36395
+sha512 27bb3eb7b21a448b06e4094bf9211a55f77978ff8468950236902e1d45613301860b11ff9556d867112630827fa7c0958e84d933d5a97afc1cf4e8db62099e4e
+pkg hacker-1.0.1.hap
+icon hacker.png
+iconsize 17201
+iconsha 665c6952144b17848c15755b9b48ec673a7c420fe5558948040e9f17fd85736e2bb2c84e6e8cc590ef4990fef7f1d6e463ca77ad9483dc386878069aa6115cd0
+end
+app hangman
+name Hangman
+version 1.0.1
+author Tech Haven Studios
+category Games
+summary Guess the word before the last balloon pops
+desc A hundred words in five subjects. Type letters or click them.
+min 0.9.19.1
+main main.py
+size 46227
+sha512 970f480a6deb8fa462ab9c040a80229cfc2f2590485c24a040f5c7c7b143176fd75b54c326e6fde7a5a1bcc394e380a7ecb26b500901d5a0ee3643896fa6c559
+pkg hangman-1.0.1.hap
+icon hangman.png
+iconsize 18948
+iconsha a0deb0153fd5e2e5a3d3eaf4056cf814d5a24449473f1fd70bf9cf670e341e89ad4ec0aaf65e23fa493bf1eaeffd5f275586a5819f9a369cd058939f8b035334
+end
+app hello
+name Hello
+version 1.0.1
+author Tech Haven Studios
+category Apps
+summary A first App Library app: buttons, a toggle and a text box
+desc The example every HavenDOS app can start from.
+desc It shows the controls of the haven module and remembers your name in its own folder.
+min 0.9.19.1
+main main.py
+size 36842
+sha512 9707bef6548058c81959872e66d8e48f76e474cc1c099e151730eaa122511819fe19c54a6b2a0f5f32d0e2fb1b9fc0edcba209e0c3585a7775814703c6bb2473
+pkg hello-1.0.1.hap
+icon hello.png
+iconsize 16736
+iconsha 1416ef247c3ce882390482ea7db7c820952a0594215bd2774e79456549cbceafab97a9baf9f85a861c4820eeeb9566eb9b2bc3ce49a58cc3c4682c7a971af551
+end
+app lights
+name Lights Out
+version 1.0.1
+author Tech Haven Studios
+category Games
+summary A press flips a light and its neighbours. Turn them all off
+desc Every level can be solved and gets a little harder. Your level is kept.
+min 0.9.19.1
+main main.py
+size 41230
+sha512 0aa0b06c7a51168f0dd0e47ca1be0bae687e694952ef5888f96d0679b16901231ac3dd2af97dc88670708fcd4e06a49472fa9d4dcc97f7e8261c8b13a8d96ad2
+pkg lights-1.0.1.hap
+icon lights.png
+iconsize 19576
+iconsha 33c2389da0e13064d45a7370516ef18e80457e0780f5a0c0e89b809c7cc96590bc1c5d18b5ce0183bcd9739c577ed0e06959d8efb501d4bc28afef72a106f574
+end
+app mtbt
+name MT7902 Bluetooth
+version 2025.8.26
+author MediaTek
+category Drivers
+summary The file this Bluetooth chip needs to start
+desc For laptops with a MediaTek MT7902. The driver itself is part of HavenDOS; this is the chip's own software, which HavenDOS sends to it every time it starts.
+desc After installing: bt start in the Terminal, then bt scan. HavenDOS can find Bluetooth devices, but not use them yet.
+kind firmware
+opens mt7902bt
+min 0.9.20
+main mt7902bt.bin
+size 551517
+sha512 adf175fa81f8e925c5dfd1539786ea506d2b70e042a29ea24255365c50ff9c242c312f151b13a1e7eb05f2b31a2bb7b1ca63ec78e36f82ca58c40bc6eadec16c
+pkg mtbt-2025.8.26.hap
+icon mtbt.png
+iconsize 19256
+iconsha c511d875d46ba64d57869937e728c37ab81da8e9ca5ef376fb741f969cf42e2d01086d40d188b8f971c7f36ee3cc0d5e328d96834ebf52ec06d600122e384fa1
+end
+app mtwifi
+name MediaTek MT7902 Wi-Fi
+version 2025.12.12
+author MediaTek
+category Drivers
+summary The files this Wi-Fi chip needs to start
+desc For laptops with a MediaTek MT7902 (Wi-Fi 6E). The driver itself is part of HavenDOS; this is the chip's own software, which HavenDOS sends to it every time it starts.
+desc Without Wi-Fi yet? Use a cable or a phone's USB tethering to get it, then run wifi start in the Terminal.
+kind firmware
+opens mt7902pa mt7902ra
+min 0.9.20
+main mt7902pa.bin
+size 879963
+sha512 5182fdaa1d4378a0ec9ef106cd0e6b90e92960f12aba3b93d4ce4a75cf376b9f694c93bac87a256618840d6bb5d57b5a0831a78092ad529c47dffb1f47466f54
+pkg mtwifi-2025.12.12.hap
+icon mtwifi.png
+iconsize 19823
+iconsha 399fed29c1c0a1eb24a5296354a36bb62ea701a21a9e46df314c8a145d8a7cca5944102c766a5bef3218cfa9a1076344c1578b7a723ea88930b84f9bddd6ac30
+end
+app paint
+name Paint
+version 1.0.2
+author Tech Haven Studios
+category Apps
+summary Draw with the mouse: pen, line, box, oval and fill
+desc Sixteen colours, undo, and Save BMP for a picture that Images opens.
+desc Your drawing is kept when you close the app. [ and ] change the brush.
+min 0.9.20
+main main.py
+size 54571
+sha512 e3d633bc1985290504e3ec500644c3501f94b32141efd84aa0b5d8014d6b4626ccfe9fb75b510f691f6516a7df3736ad8a69be6baa4eb4da997101b90c930ae6
+pkg paint-1.0.2.hap
+icon paint.png
+iconsize 21024
+iconsha 0e4da3a3b9bb98b05b1356863bfebb4cbe8cdc44d0a2041f7530ced35ce9d986df2d5b9dda84b845dba114d1a91f6dfa74d6c0c7c75458fc27393be434c5bc33
+end
+app pinball
+name Pinball
+version 1.0.1
+author Tech Haven
+category Games
+summary The harbour table: buoys, a lighthouse, three balls
+desc A pinball table at a harbour by night.
+desc Hit the buoys, sink the four boats, and roll through B-A-Y at the top to raise the multiplier. Three visits to the lighthouse bring a storm: three balls at once.
+desc Left and Right arrows (or Z and M) are the flippers, hold Down or Space to pull the plunger, Up nudges the table. Nudge it too much and it tilts. F11 for the full screen.
+kind native
+min 0.9.20
+main app32.hx
+size 141010
+sha512 573d4b7abcf0f3095b38680b81245e322140e369afbdb6e773df24ee7d7d89c16cad92a6ee36b5fdf97f6620d8a56709e71f53d7bd32b71289583af275539989
+pkg pinball-1.0.1.hap
+icon pinball.png
+iconsize 19657
+iconsha 466c5e2c01e9a622e5ba0ae67633824b5c1c159b5850bb661fdca8befd10d65684697700a04929a5752fdf78d7a8aa7ac588ade9cd02bb8895ddf8a29e4bc3fb
+end
+app quiz
+name Quiz
+version 1.0.1
+author Tech Haven Studios
+category Games
+summary Computers, internet, games, science and the world
+desc Ten questions a round, and the best score for every subject.
+min 0.9.20
+main main.py
+size 46708
+sha512 8d9eef4ce55e93a629bc8aac27d437e40d0ec0147d0ef741f8102ce6f32708899650f0fa2cc07bdbb3fbf9544f112839f76ed936a340f822bcb9e18c9e4f9aea
+pkg quiz-1.0.1.hap
+icon quiz.png
+iconsize 17294
+iconsha 71c7626d23c9dc49647b867f65c621df3445bb120e283af3fe5cd22fa878941e8b1730fb20f1b191a7c8ee4ecfc87aaad18257f9ec141e809fa95c83fd4f8c85
+end
+app sheets
+name Sheets
+version 1.0.0
+author Tech Haven
+category Apps
+summary Tables that calculate, also for Excel
+desc Lists, budgets and marks in cells that work things out: 190 functions, from SUM to VLOOKUP, with help while you type.
+desc Opens and saves Excel workbooks (.xlsx) and .csv, also straight from a USB stick, and keeps what it doesn't know in a workbook instead of throwing it away.
+desc More sheets, number formats, colours and lines, sorting, filling, find and replace, and pages as PDF. An unsaved workbook is there again if the computer goes off.
+kind native
+opens xlsx csv xlsm
+min 0.9.20.2
+main app32.hx
+size 1711976
+sha512 87f7160031ddc4568bc98057fbf468a044bde75f6a4838e10799bed5273bb5d498ac1fc1e1f6397e50864f844c3be6fda001a84ba7bfe8dea30969d9d763e708
+pkg sheets-1.0.0.hap
+icon sheets.png
+iconsize 17813
+iconsha 3b56e84395f35e4099462e0c1c48384a47f4416a59012ac01bb54d1132507039941840da195511cc78378ffc9a78907fa420c6143e6ed61b2eec5d72d1a3ebd8
+end
+app solitair
+name Solitaire
+version 1.0.1
+author Tech Haven Studios
+category Games
+summary Klondike with drag and drop, undo and auto-move
+desc Sort all 52 cards by suit, from ace to king.
+desc Drag cards, double-click one to send it up, right-click to send up everything that can go.
+desc Space turns a card, U undoes, N deals again.
+min 0.9.19.1
+main main.py
+size 54041
+sha512 c344f6ca9b71f4746f3a3fab5a8f3d0c235418c6723c7064ae425558c4cd9ce1e74dde79fc291289faa34d9440b95f2063a0697513de5bbafe9f04a17ab3c60d
+pkg solitair-1.0.1.hap
+icon solitair.png
+iconsize 18145
+iconsha 01feda95c2fdb9e154db8b58daf495b9c4ac95b0e0d28a73e187edff251cf042cead1b8f7ec378bc1838137bb9d055d1057ca3164b01226aeb9f506ec2bf9dc2
+end
+app sudoku
+name Sudoku
+version 1.0.1
+author Tech Haven Studios
+category Games
+summary Three levels, notes and hints; keeps your game
+desc Every puzzle has exactly one answer.
+desc Type a number or click it. Notes puts small numbers in a cell.
+desc Close it any time: the game is still there when you come back.
+min 0.9.19.1
+main main.py
+size 58271
+sha512 cd4c1c3a12078d4762ec2e2e6239b4d5494daba325f38c643a3390b755a73559dbb63412c7e632b15957514d341e308cc11a3920a77e269d44ad7457ff5da368
+pkg sudoku-1.0.1.hap
+icon sudoku.png
+iconsize 20608
+iconsha 39e8d1f5a4d8fd0e4cceeb1212c510470a021b9abddd7bae56b36cf93acac81a77d550955acbafab2e6e4e7b3ded3cb1f7e923cd64a8881463b00555ad2345e6
+end
+app tour3d
+name 3D Tour
+version 1.0.0
+author Tech Haven
+category Media
+summary An island, chrome and planets in 3D
+desc Three places that show what HavenDOS can draw in 3D without a graphics driver: the processor does it all.
+desc Walk over an island with W, A, S and D, turn chrome shapes around, or zoom out past the planets. Drag with the mouse to look around.
+desc The number in the corner is how many pictures a second your PC draws. Too few? Press R for half the detail.
+kind native
+min 0.9.20.2
+main app32.hx
+size 133750
+sha512 6410e73c3a73267ad72997eb3c3f52acb1c5d2bbc02bb7c933c3ffc970f429bedcc41df3f59b19789ba25393bfbd0491e635f4dc9ba8dac92f9eff9d39f599bf
+pkg tour3d-1.0.0.hap
+icon tour3d.png
+iconsize 19169
+iconsha 2b96825859a153ff616a43074eddf60dfecb7821807757db3311e8924851f0771c1acc261b7ce934944340ce9a1604e82378d422c79b20bf78374b84466bb017
+end
+app writer
+name Writer
+version 1.0.0
+author Tech Haven
+category Apps
+summary Letters and reports, also for Word
+desc Write on real pages: headings, lists, tables, pictures, colours, headers and page numbers.
+desc Opens and saves Word documents (.docx) and plain text, also straight from a USB stick, and keeps what it doesn't know in a document instead of throwing it away.
+desc Save as PDF to print it or hand it in. Undo goes back as far as you like, and an unsaved document is there again if the computer goes off.
+kind native
+opens docx txt
+min 0.9.20.2
+main app32.hx
+size 1563105
+sha512 5be1d237ca7777923d3a18de80b2a5053a03be23310470cf3a1600cf6c78c101300c16bda93bf601b3929685d7c14a831c5533d7d7e5f40ad2bc5b0fd29da2e7
+pkg writer-1.0.0.hap
+icon writer.png
+iconsize 15844
+iconsha 174c32218a8cf698abe54629f7cba7697fb3d46f8e76331cc2e2689e445d0658c6798ab60555f335587027ae1811f2d625f1d504cc9c057362138aac268da837
+end
